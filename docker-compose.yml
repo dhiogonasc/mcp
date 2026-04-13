@@ -1,0 +1,12 @@
+services:
+  mcp-server:
+    build: .
+    container_name: python_mcp_orchestrator
+    env_file:
+      - .env
+    environment:
+      - API_BASE_URL=${API_BASE_URL}
+      - API_TOKEN=${API_TOKEN}
+    stdin_open: true
+    tty: true
+    restart: unless-stopped

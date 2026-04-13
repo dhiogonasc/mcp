@@ -1,0 +1,38 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Ambientes Virtuais ---
+.venv/
+venv/
+ENV/
+env/
+lib/
+bin/
+
+# --- Configurações e Segredos (CRÍTICO) ---
+.env
+.env.local
+.env.*.local
+
+# --- Docker ---
+# Geralmente não ignoramos o docker-compose, mas ignoramos dados de volumes se houver
+# data/
+
+# --- VS Code ---
+.vscode/
+# Se você quiser manter as recomendações de extensões, remova a linha abaixo:
+# .vscode/*
+# !.vscode/extensions.json
+
+# --- Sistema Operacional ---
+.DS_Store
+Thumbs.db
+
+# --- MCP / Logs ---
+*.log
+mcp.log
